@@ -1,6 +1,6 @@
-# GCC Finance Calculators
+# Hisabi · حسابي
 
-A bilingual (English + Arabic, RTL) Laravel 11 platform of finance calculators for the UAE and Saudi Arabia. It includes a professional day count convention suite for fixed-income work. Every result comes with a step-by-step breakdown.
+**The GCC Finance Hub.** A bilingual (English + Arabic, RTL) Laravel 11 platform of finance calculators for the UAE and Saudi Arabia. It includes a professional day count convention suite for fixed-income work. Every result comes with a step-by-step breakdown.
 
 ## Calculators
 

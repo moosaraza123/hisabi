@@ -5,22 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>@yield('title', 'Day Count Calculator') — Professional Financial Calculator</title>
+    <title>@yield('title', 'Day Count Calculator') — Hisabi</title>
 
     <meta name="description" content="@yield('meta_description', 'Professional day count convention calculator for financial instruments. Calculate 30/360, Actual/365, Actual/360, and more with step-by-step explanations.')">
     <meta name="keywords" content="@yield('meta_keywords', 'day count calculator, 30/360, actual/365, bond calculator, interest calculator, financial calculator')">
     <meta name="robots" content="@yield('robots', 'index, follow')">
     <link rel="canonical" href="@yield('canonical', url()->current())">
 
-    <meta property="og:title" content="@yield('og_title', 'Day Count Calculator — Professional Financial Calculator')">
+    <meta property="og:title" content="@yield('og_title', 'Day Count Calculator — Hisabi')">
     <meta property="og:description" content="@yield('og_description', 'Professional day count convention calculator for bonds, loans, and derivatives. Calculate 30/360, Actual/365, Actual/360 and more.')">
     <meta property="og:type" content="website">
     <meta property="og:url" content="@yield('canonical', url()->current())">
-    <meta property="og:site_name" content="30/360 Day Count Calculator">
+    <meta property="og:site_name" content="Hisabi">
     <meta property="og:image" content="{{ asset('images/og-image.png') }}">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="@yield('og_title', 'Day Count Calculator — Professional Financial Calculator')">
+    <meta name="twitter:title" content="@yield('og_title', 'Day Count Calculator — Hisabi')">
     <meta name="twitter:description" content="@yield('og_description', 'Professional day count convention calculator for bonds, loans, and derivatives.')">
     <meta name="twitter:image" content="{{ asset('images/og-image.png') }}">
 
@@ -31,7 +31,7 @@
     {
         "@context": "https://schema.org",
         "@type": "WebApplication",
-        "name": "30/360 Day Count Calculator",
+        "name": "Hisabi Day Count Calculator",
         "url": "{{ url('/calculator') }}",
         "description": "Professional day count convention calculator for financial instruments including bonds, loans, and derivatives.",
         "applicationCategory": "FinanceApplication",
@@ -178,7 +178,7 @@
             </div>
             <hr class="my-4">
             <div class="text-center footer-copyright">
-                &copy; {{ date('Y') }} 30/360 Calculator. All rights reserved.
+                &copy; {{ date('Y') }} Hisabi. All rights reserved.
                 <span class="mx-2" style="opacity:.3;">|</span>
                 Built with <a href="https://laravel.com" style="color:#c9a227;text-decoration:none;">Laravel</a>
             </div>

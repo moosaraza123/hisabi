@@ -1,9 +1,9 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "hisabi/hisabi",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
-    "keywords": ["laravel", "framework"],
+    "description": "Hisabi - bilingual GCC finance calculators (UAE + KSA) with a professional day count suite.",
+    "keywords": ["finance", "calculator", "gcc", "uae", "ksa", "day-count"],
     "license": "MIT",
     "require": {
         "php": "^8.2",

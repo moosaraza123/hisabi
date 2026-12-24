@@ -33,7 +33,7 @@ class VerifySubscriptionMail extends Mailable implements ShouldQueue
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Verify Your Email - Day Count Calculator',
+            subject: 'Verify Your Email — Hisabi',
         );
     }
 

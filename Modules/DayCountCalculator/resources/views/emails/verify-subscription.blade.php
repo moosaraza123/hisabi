@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Verify Your Email - Day Count Calculator</title>
+    <title>Verify Your Email — Hisabi</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -75,7 +75,7 @@
 
         <h1>Verify Your Email Address</h1>
 
-        <p>Thank you for subscribing to Day Count Calculator updates!</p>
+        <p>Thank you for subscribing to Hisabi updates!</p>
 
         <p>Please click the button below to verify your email address and activate your subscription:</p>
 
@@ -106,8 +106,8 @@
                 <a href="{{ route('subscribe.unsubscribe', ['email' => $subscriber->email, 'token' => $subscriber->verification_token]) }}" style="color: #94a3b8;">Unsubscribe</a>
             </p>
             <p>
-                <strong>Day Count Calculator</strong><br>
-                Professional Financial Calculation Tools
+                <strong>Hisabi</strong><br>
+                GCC Finance Hub
             </p>
             <p style="font-size: 12px; color: #94a3b8;">
                 This is an automated email. Please do not reply directly to this message.

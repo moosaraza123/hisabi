@@ -4,7 +4,7 @@
 
     ## Project Overview
 
-    A Laravel 11 application for calculating bond/derivative day count conventions (30/360, Actual/365, etc.) with user authentication, calculation history, email subscriptions, and export features.
+    **Hisabi** (حسابي): a bilingual (EN + AR) GCC finance calculators platform built on Laravel 11. Includes a module for calculating bond/derivative day count conventions (30/360, Actual/365, etc.) with user authentication, calculation history, email subscriptions, and export features.
 
     ## Commands
 

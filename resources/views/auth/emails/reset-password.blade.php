@@ -34,9 +34,9 @@
 
             <!-- Header -->
             <div class="header">
-                <div class="logo-mark">30</div>
+                <div class="logo-mark">H</div>
                 <h1>{{ $appName }}</h1>
-                <p>Bond &amp; Derivative Day Count Calculator</p>
+                <p>GCC Finance Hub</p>
             </div>
 
             <!-- Body -->
