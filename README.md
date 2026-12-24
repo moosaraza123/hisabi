@@ -6,7 +6,7 @@ A bilingual (English + Arabic, RTL) Laravel 11 platform of finance calculators f
 
 ### Day count conventions (`Modules/DayCountCalculator`)
 
-30/360 US · 30/360 Bond Basis · 30E/360 (Eurobond) · 30E/360 ISDA · Actual/360 · Actual/364 · Actual/365 Fixed · Actual/Actual ICMA · Actual/Actual ISDA
+30/360 US · 30/360 Bond Basis · 30E/360 (Eurobond) · 30E/360 ISDA · Actual/360 · Actual/364 · Actual/365 Fixed · Actual/Actual · Actual/Actual ISDA
 
 - Step-by-step explanation of each result
 - Compare several conventions for the same date range
