@@ -21,3 +21,10 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+
+# Private planning / business notes (kept locally, never committed)
+/tasks.md
+/docs/MVP-PLAN.md
+/docs/PLATFORM-PLAN.md
+/docs/PROGRESS.md
+/docs/POST-DEPLOY.md

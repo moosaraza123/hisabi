@@ -1,66 +1,66 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# GCC Finance Calculators
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A bilingual (English + Arabic, RTL) Laravel 11 platform of finance calculators for the UAE and Saudi Arabia. It includes a professional day count convention suite for fixed-income work. Every result comes with a step-by-step breakdown.
 
-## About Laravel
+## Calculators
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+### Day count conventions (`Modules/DayCountCalculator`)
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+30/360 US · 30/360 Bond Basis · 30E/360 (Eurobond) · 30E/360 ISDA · Actual/360 · Actual/364 · Actual/365 Fixed · Actual/Actual ICMA · Actual/Actual ISDA
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- Step-by-step explanation of each result
+- Compare several conventions for the same date range
+- Accounts for saving, naming and favouriting calculations
+- PDF and Excel export
+- Email subscriptions with verification
+- Admin dashboard with usage analytics
 
-## Learning Laravel
+### Gulf calculators (`Modules/GulfCalculators`)
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+| UAE | Saudi Arabia | Both |
+|---|---|---|
+| End-of-service gratuity | End-of-service award | VAT |
+| Take-home salary (GPSSA) | GOSI / net salary | Zakat (live gold nisab) |
+| Corporate tax | Iqama & dependant fees | Loan / EMI |
+| Overstay fines | Real estate transaction tax (RETT) | |
+| Mortgage affordability | | |
+| Personal loan eligibility | | |
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+Every page is served in English at `/…` and in Arabic at `/ar/…`.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Tech stack
 
-## Laravel Sponsors
+Laravel 11 · MySQL · nwidart/laravel-modules · Vite · Tailwind CSS · Alpine.js · Chart.js · Flatpickr · Laravel Excel · DomPDF
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## Getting started
 
-### Premium Partners
+```bash
+git clone https://github.com/moosaraza123/30-360-project.git
+cd 30-360-project
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+composer install
+npm install
 
-## Contributing
+cp .env.example .env
+php artisan key:generate
+# Fill in DB_* and SUPER_ADMIN_* in .env
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+php artisan migrate
+php artisan db:seed --class=SuperAdminSeeder
 
-## Code of Conduct
+composer dev   # server, queue worker, logs and Vite
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+If `SUPER_ADMIN_PASSWORD` is empty, the seeder generates a random password and prints it once.
 
-## Security Vulnerabilities
+Transactional emails are queued, so a queue worker must run in every environment. See [docs/DEPLOY.md](docs/DEPLOY.md) for production setup.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## Tests
+
+```bash
+vendor/bin/phpunit
+```
 
 ## License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+MIT
